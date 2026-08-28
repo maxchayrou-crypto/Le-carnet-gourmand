@@ -1,0 +1,264 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f6f7fb;
+    color: #111827;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    font-size: 14px;
+}
+
+.header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.header-content {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 0 16px;
+    height: 68px;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+}
+
+.logo h1 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.logo p {
+    margin: 2px 0 0;
+    color: #6b7280;
+    font-size: 12px;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 14px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 16px;
+}
+
+.card h2 {
+    margin: 12px 0 14px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.comments-card h2 {
+    font-size: 18px;
+    margin-top: 12px;
+}
+
+.intro {
+    margin: 0 0 10px;
+    color: #6b7280;
+}
+
+.recipe-zone {
+    background-color: #fafafa;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 14px;
+}
+
+.recipe-zone h3 {
+    margin: 12px 0 10px;
+    font-size: 18px;
+}
+
+.recipe-zone h3:first-child {
+    margin-top: 12px;
+}
+
+.recipe-zone ul,
+.recipe-zone ol {
+    margin-top: 0;
+    padding-left: 30px;
+}
+
+.recipe-zone li {
+    line-height: 1.45;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background-color: #ffffff;
+    color: #111827;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+input {
+    height: 40px;
+}
+
+textarea {
+    min-height: 78px;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.help-text {
+    margin: 6px 0 0;
+    color: #6b7280;
+    font-size: 12px;
+}
+
+.publish-button {
+    width: 100%;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 12px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.publish-button:hover {
+    opacity: 0.9;
+}
+
+.error-message {
+    display: none;
+    margin: 8px 0 0;
+    padding: 8px;
+    border-radius: 8px;
+    background-color: #fee2e2;
+    color: #dc2626;
+    font-size: 12px;
+}
+
+.error-message.visible {
+    display: block;
+}
+
+.comments-title {
+    margin-top: 18px !important;
+    margin-bottom: 12px !important;
+}
+
+.comment {
+    padding: 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background-color: #ffffff;
+}
+
+.comment + .comment {
+    margin-top: 12px;
+}
+
+.comment-author {
+    margin: 0 0 12px;
+    font-weight: 700;
+}
+
+.comment-text {
+    margin: 0 0 16px;
+    color: #111827;
+}
+
+.delete-button {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: transparent;
+    color: #dc2626;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    text-decoration: underline;
+}
+
+.footer {
+    margin-top: 0;
+    min-height: 44px;
+    border-top: 1px solid #e5e7eb;
+    background-color: #f6f7fb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 12px;
+}
+
+
+/* Responsive */
+@media (max-width: 900px) {
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .recipe-card {
+        order: 1;
+    }
+
+    .comments-card {
+        order: 2;
+    }
+}

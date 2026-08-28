@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Carnet Gourmand</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <span class="logo-icon">🍳</span>
+
+                <div>
+                    <h1>Le Carnet Gourmand</h1>
+                    <p>Avis des lecteurs</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <div class="content">
+
+            <!-- Zone recette -->
+            <section class="card recipe-card">
+
+                <h2>Pâtes crémeuses au citron</h2>
+
+                <p class="intro">
+                    Laissez votre avis sur cette recette grâce au formulaire ci-contre.
+                </p>
+
+                <div class="recipe-zone">
+
+                    <h3>Ingrédients</h3>
+
+                    <ul>
+                        <li>Pâtes</li>
+                        <li>Crème</li>
+                        <li>Citron</li>
+                        <li>Parmesan</li>
+                    </ul>
+
+                    <h3>Préparation</h3>
+
+                    <ol>
+                        <li>Cuire les pâtes.</li>
+                        <li>Mélanger la crème et le citron.</li>
+                        <li>Ajouter le parmesan.</li>
+                    </ol>
+
+                </div>
+
+            </section>
+
+            <!-- Zone commentaires -->
+            <section class="card comments-card">
+
+                <h2>Laisser un commentaire</h2>
+
+                <form id="comment-form">
+
+                    <div class="form-group">
+                        <label for="name">Votre nom</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Ex : Léa"
+                        >
+
+                        <p class="help-text">Minimum 2 caractères</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comment">Votre commentaire</label>
+
+                        <textarea
+                            id="comment"
+                            name="comment"
+                            placeholder="Votre avis sur la recette..."
+                        ></textarea>
+
+                        <p class="help-text">Minimum 10 caractères</p>
+                    </div>
+
+                    <button type="submit" class="publish-button">
+                        Publier
+                    </button>
+
+                    <p id="error-message" class="error-message"></p>
+
+                </form>
+
+                <h2 class="comments-title">Commentaires</h2>
+
+                <div id="comments-list">
+
+                    <article class="comment">
+                        <p class="comment-author">Téo</p>
+                        <p class="comment-text">Superbe recette !</p>
+
+                        <button type="button" class="delete-button">
+                            🗑️ Supprimer
+                        </button>
+                    </article>
+
+                    <article class="comment">
+                        <p class="comment-author">Léa</p>
+                        <p class="comment-text">Test de commentaire</p>
+
+                        <button type="button" class="delete-button">
+                            🗑️ Supprimer
+                        </button>
+                    </article>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>Devoir JavaScript — Frontend</p>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+
+</body>
+</html>
